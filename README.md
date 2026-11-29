@@ -25,15 +25,15 @@
     "overview": {
         "public_repos": 16,
         "stars_received": 10,
-        "total_commits": 333,
+        "total_commits": 334,
         "pull_requests_opened": 66,
         "issues_opened": 120,
         "repos_contributed_to": 7
     },
     "contributions": {
-        "total": 316,
-        "current_streak": 10,
-        "longest_streak": 10
+        "total": 317,
+        "current_streak": 11,
+        "longest_streak": 11
     },
     "top_languages": {
         "C++": 40.95,
@@ -53,12 +53,17 @@
 
 ```bash
 {
-    "total_plays": 11029,
+    "total_plays": 11135,
     "top_tracks": [
         {
             "track": "All Falls Down",
             "artist": "Alan Walker",
             "plays": "5"
+        },
+        {
+            "track": "Wake (Live)",
+            "artist": "Hillsong Young & Free",
+            "plays": "4"
         },
         {
             "track": "Run Free (feat. IVIE)",
@@ -71,13 +76,8 @@
             "plays": "3"
         },
         {
-            "track": "Wake (Live)",
-            "artist": "Hillsong Young & Free",
-            "plays": "3"
-        },
-        {
-            "track": "Sound of Walking Away",
-            "artist": "Illenium",
+            "track": "Peaches",
+            "artist": "Justin Bieber",
             "plays": "3"
         }
     ]
@@ -94,32 +94,32 @@
 {
     "last_7_days": {
         "range": "last_7_days",
-        "total_time": "22 hrs 29 mins",
+        "total_time": "16 hrs 48 mins",
         "languages": [
             {
                 "name": "TypeScript",
-                "text": "8 hrs 2 mins",
-                "percent": 33.69
-            },
-            {
-                "name": "Markdown",
-                "text": "5 hrs 21 mins",
-                "percent": 22.44
+                "text": "6 hrs 17 mins",
+                "percent": 36.5
             },
             {
                 "name": "Vue",
-                "text": "4 hrs 20 mins",
-                "percent": 18.19
+                "text": "3 hrs 36 mins",
+                "percent": 20.95
             },
             {
-                "name": "Other",
-                "text": "1 hr 21 mins",
-                "percent": 5.69
+                "name": "Markdown",
+                "text": "3 hrs 4 mins",
+                "percent": 17.82
             },
             {
                 "name": "YAML",
-                "text": "1 hr 7 mins",
-                "percent": 4.7
+                "text": "1 hr 4 mins",
+                "percent": 6.19
+            },
+            {
+                "name": "JSON",
+                "text": "47 mins",
+                "percent": 4.55
             }
         ]
     }
@@ -135,5 +135,5 @@ Process finished with exit code 0
 ```
 
 <!--START_SECTION:refresh-->
-<p align="right"><small>Last refreshed: 2026-11-28 06:24 UTC</small></p>
+<p align="right"><small>Last refreshed: 2026-11-29 05:43 UTC</small></p>
 <!--END_SECTION:refresh-->
