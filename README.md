@@ -25,15 +25,15 @@
     "overview": {
         "public_repos": 16,
         "stars_received": 10,
-        "total_commits": 334,
+        "total_commits": 343,
         "pull_requests_opened": 66,
         "issues_opened": 120,
         "repos_contributed_to": 7
     },
     "contributions": {
-        "total": 317,
-        "current_streak": 11,
-        "longest_streak": 11
+        "total": 315,
+        "current_streak": 12,
+        "longest_streak": 12
     },
     "top_languages": {
         "C++": 40.95,
@@ -53,22 +53,12 @@
 
 ```bash
 {
-    "total_plays": 11135,
+    "total_plays": 11210,
     "top_tracks": [
         {
             "track": "All Falls Down",
             "artist": "Alan Walker",
-            "plays": "5"
-        },
-        {
-            "track": "Wake (Live)",
-            "artist": "Hillsong Young & Free",
             "plays": "4"
-        },
-        {
-            "track": "Run Free (feat. IVIE)",
-            "artist": "Deep Chills",
-            "plays": "3"
         },
         {
             "track": "Shape of You",
@@ -76,8 +66,18 @@
             "plays": "3"
         },
         {
-            "track": "Peaches",
-            "artist": "Justin Bieber",
+            "track": "Wake (Live)",
+            "artist": "Hillsong Young & Free",
+            "plays": "3"
+        },
+        {
+            "track": "Dancing With Your Ghost",
+            "artist": "Sasha Alex Sloan",
+            "plays": "3"
+        },
+        {
+            "track": "Hey Mamma (Radio Edit)",
+            "artist": "Sunstroke Project",
             "plays": "3"
         }
     ]
@@ -94,32 +94,32 @@
 {
     "last_7_days": {
         "range": "last_7_days",
-        "total_time": "16 hrs 48 mins",
+        "total_time": "13 hrs 13 mins",
         "languages": [
             {
                 "name": "TypeScript",
-                "text": "6 hrs 17 mins",
-                "percent": 36.5
+                "text": "7 hrs 28 mins",
+                "percent": 55.26
             },
             {
                 "name": "Vue",
-                "text": "3 hrs 36 mins",
-                "percent": 20.95
+                "text": "4 hrs 13 mins",
+                "percent": 31.23
             },
             {
                 "name": "Markdown",
-                "text": "3 hrs 4 mins",
-                "percent": 17.82
+                "text": "41 mins",
+                "percent": 5.11
             },
             {
-                "name": "YAML",
-                "text": "1 hr 4 mins",
-                "percent": 6.19
+                "name": "JavaScript",
+                "text": "21 mins",
+                "percent": 2.68
             },
             {
-                "name": "JSON",
-                "text": "47 mins",
-                "percent": 4.55
+                "name": "Other",
+                "text": "18 mins",
+                "percent": 2.26
             }
         ]
     }
@@ -135,5 +135,5 @@ Process finished with exit code 0
 ```
 
 <!--START_SECTION:refresh-->
-<p align="right"><small>Last refreshed: 2026-11-29 05:43 UTC</small></p>
+<p align="right"><small>Last refreshed: 2026-11-30 06:19 UTC</small></p>
 <!--END_SECTION:refresh-->
