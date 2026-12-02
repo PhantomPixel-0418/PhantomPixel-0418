@@ -25,15 +25,15 @@
     "overview": {
         "public_repos": 16,
         "stars_received": 10,
-        "total_commits": 352,
+        "total_commits": 353,
         "pull_requests_opened": 66,
         "issues_opened": 120,
         "repos_contributed_to": 7
     },
     "contributions": {
-        "total": 316,
-        "current_streak": 13,
-        "longest_streak": 13
+        "total": 317,
+        "current_streak": 14,
+        "longest_streak": 14
     },
     "top_languages": {
         "C++": 40.95,
@@ -94,32 +94,32 @@
 {
     "last_7_days": {
         "range": "last_7_days",
-        "total_time": "10 hrs 46 mins",
+        "total_time": "8 hrs 50 mins",
         "languages": [
             {
                 "name": "TypeScript",
-                "text": "6 hrs 2 mins",
-                "percent": 54.56
+                "text": "5 hrs 5 mins",
+                "percent": 56.19
             },
             {
                 "name": "Vue",
-                "text": "3 hrs 34 mins",
-                "percent": 32.29
-            },
-            {
-                "name": "Markdown",
-                "text": "41 mins",
-                "percent": 6.24
+                "text": "3 hrs 17 mins",
+                "percent": 36.27
             },
             {
                 "name": "Other",
-                "text": "18 mins",
-                "percent": 2.77
+                "text": "12 mins",
+                "percent": 2.37
             },
             {
                 "name": "JSON",
-                "text": "11 mins",
-                "percent": 1.79
+                "text": "9 mins",
+                "percent": 1.72
+            },
+            {
+                "name": "Markdown",
+                "text": "5 mins",
+                "percent": 0.94
             }
         ]
     }
@@ -135,5 +135,5 @@ Process finished with exit code 0
 ```
 
 <!--START_SECTION:refresh-->
-<p align="right"><small>Last refreshed: 2026-12-01 14:24 UTC</small></p>
+<p align="right"><small>Last refreshed: 2026-12-02 20:12 UTC</small></p>
 <!--END_SECTION:refresh-->
