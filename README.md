@@ -25,15 +25,15 @@
     "overview": {
         "public_repos": 16,
         "stars_received": 10,
-        "total_commits": 353,
+        "total_commits": 354,
         "pull_requests_opened": 66,
         "issues_opened": 120,
         "repos_contributed_to": 7
     },
     "contributions": {
-        "total": 317,
-        "current_streak": 14,
-        "longest_streak": 14
+        "total": 318,
+        "current_streak": 15,
+        "longest_streak": 15
     },
     "top_languages": {
         "C++": 40.95,
@@ -94,32 +94,32 @@
 {
     "last_7_days": {
         "range": "last_7_days",
-        "total_time": "8 hrs 50 mins",
+        "total_time": "7 hrs 54 mins",
         "languages": [
             {
                 "name": "TypeScript",
-                "text": "5 hrs 5 mins",
-                "percent": 56.19
+                "text": "4 hrs 23 mins",
+                "percent": 54.14
             },
             {
                 "name": "Vue",
-                "text": "3 hrs 17 mins",
-                "percent": 36.27
+                "text": "3 hrs 11 mins",
+                "percent": 39.34
             },
             {
                 "name": "Other",
                 "text": "12 mins",
-                "percent": 2.37
-            },
-            {
-                "name": "JSON",
-                "text": "9 mins",
-                "percent": 1.72
+                "percent": 2.64
             },
             {
                 "name": "Markdown",
                 "text": "5 mins",
-                "percent": 0.94
+                "percent": 1.05
+            },
+            {
+                "name": "JavaScript",
+                "text": "4 mins",
+                "percent": 0.99
             }
         ]
     }
@@ -135,5 +135,5 @@ Process finished with exit code 0
 ```
 
 <!--START_SECTION:refresh-->
-<p align="right"><small>Last refreshed: 2026-12-02 20:12 UTC</small></p>
+<p align="right"><small>Last refreshed: 2026-12-03 23:52 UTC</small></p>
 <!--END_SECTION:refresh-->
