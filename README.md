@@ -25,15 +25,15 @@
     "overview": {
         "public_repos": 16,
         "stars_received": 10,
-        "total_commits": 355,
+        "total_commits": 356,
         "pull_requests_opened": 66,
         "issues_opened": 120,
         "repos_contributed_to": 7
     },
     "contributions": {
-        "total": 319,
-        "current_streak": 16,
-        "longest_streak": 16
+        "total": 320,
+        "current_streak": 17,
+        "longest_streak": 17
     },
     "top_languages": {
         "C++": 40.95,
@@ -94,32 +94,32 @@
 {
     "last_7_days": {
         "range": "last_7_days",
-        "total_time": "7 hrs 54 mins",
+        "total_time": "9 hrs 58 mins",
         "languages": [
             {
                 "name": "TypeScript",
-                "text": "4 hrs 23 mins",
-                "percent": 54.14
+                "text": "5 hrs 7 mins",
+                "percent": 50.35
             },
             {
                 "name": "Vue",
-                "text": "3 hrs 11 mins",
-                "percent": 39.34
+                "text": "4 hrs",
+                "percent": 39.3
+            },
+            {
+                "name": "JSON",
+                "text": "15 mins",
+                "percent": 2.56
             },
             {
                 "name": "Other",
                 "text": "12 mins",
-                "percent": 2.64
+                "percent": 2.1
             },
             {
-                "name": "Markdown",
-                "text": "5 mins",
-                "percent": 1.05
-            },
-            {
-                "name": "JavaScript",
-                "text": "4 mins",
-                "percent": 0.99
+                "name": "CSS",
+                "text": "12 mins",
+                "percent": 2.08
             }
         ]
     }
@@ -135,5 +135,5 @@ Process finished with exit code 0
 ```
 
 <!--START_SECTION:refresh-->
-<p align="right"><small>Last refreshed: 2026-12-04 13:00 UTC</small></p>
+<p align="right"><small>Last refreshed: 2026-12-05 06:08 UTC</small></p>
 <!--END_SECTION:refresh-->
