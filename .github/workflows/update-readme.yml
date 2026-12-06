@@ -20,6 +20,22 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      - name: Update Fastfetch header
+        continue-on-error: true
+        timeout-minutes: 2
+        shell: bash
+        run: |
+          work_dir=$(mktemp -d "$RUNNER_TEMP/readme-fastfetch.XXXXXX")
+          mkdir "$work_dir/download" "$work_dir/package"
+          archive="$work_dir/download/fastfetch.deb"
+          curl --fail --silent --show-error --location --max-time 60 \
+            --output "$archive" \
+            https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64.deb
+          printf '%s  %s\n' 'ed2680d98c2cf32e4f923c957ae5f825077b6e92f45c124d3447d4173086b6ce' "$archive" \
+            | sha256sum --check
+          dpkg-deb -x "$archive" "$work_dir/package"
+          python3 scripts/update_fastfetch.py "$work_dir/package/usr/bin/fastfetch"
+
       - name: Update GitHub stats
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

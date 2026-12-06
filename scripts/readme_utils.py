@@ -3,7 +3,7 @@
 Each dynamic section of README.md is wrapped in two HTML comments:
 
     <!--START_SECTION:<name>-->
-    ```bash
+    ```console
     <content>
     ```
     <!--END_SECTION:<name>-->
@@ -16,7 +16,21 @@ comments, the rendered README keeps its clean terminal look.
 import re
 
 README_PATH = "README.md"
-FENCE = "bash"
+FENCE = "console"
+PROMPT = "jinyu@github:~$"
+
+
+def display_value(value, fallback="Unknown"):
+    """将外部数据整理成单行文本，并保留零值。"""
+    if value is None:
+        return fallback
+    return " ".join(str(value).split()) or fallback
+
+
+def display_percent(value):
+    """给已知百分比加单位。"""
+    value = display_value(value, fallback="")
+    return f"{value}%" if value else "Unknown"
 
 
 def read_readme():
@@ -40,7 +54,10 @@ def replace_section(text, section, content, fence=FENCE):
     """
     start = f"<!--START_SECTION:{section}-->"
     end = f"<!--END_SECTION:{section}-->"
-    pattern = re.compile(re.escape(start) + r"[\s\S]+?" + re.escape(end))
+    # 只识别独占一行的标记，避免曲名等外部文本被当成边界。
+    pattern = re.compile(
+        rf"^{re.escape(start)}\r?\n.*?^{re.escape(end)}(?=\r?$)", re.MULTILINE | re.DOTALL
+    )
     if not pattern.search(text):
         raise SystemExit(f"Markers for section '{section}' not found in {README_PATH}")
     if fence:

@@ -16,7 +16,7 @@ import os
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
-from readme_utils import update_section
+from readme_utils import PROMPT, display_percent, display_value, update_section
 
 API = "https://wakatime.com/api/v1/users/{user_id}/stats"
 TIMEOUT = 30
@@ -36,26 +36,41 @@ def fetch_stats(user_id):
     return data
 
 
-def render_range(stats):
-    """Render the stats payload as a JSON-friendly dict."""
+def render(stats):
+    """将 WakaTime 的统计数据渲染为终端输出。"""
+    if stats is None:
+        return f"{PROMPT} coding\n\n  Unavailable"
+
+    time_range = display_value(stats.get("range")).replace("_", " ")
+    total_time = display_value(stats.get("human_readable_total"))
+    lines = [
+        f"{PROMPT} coding",
+        "",
+        f"  Range       {time_range}",
+        f"  Total time  {total_time}",
+        "",
+        "Top languages:",
+    ]
     languages = []
     for language in (stats.get("languages") or [])[:LANG_COUNT]:
+        name = display_value(language.get("name"))
+        duration = display_value(language.get("text"))
         try:
-            percent = round(float(language.get("percent", 0)), 2)
+            percent = round(float(language.get("percent")), 2)
         except (TypeError, ValueError):
             percent = None
-        languages.append(
-            {
-                "name": language.get("name"),
-                "text": language.get("text", ""),
-                "percent": percent,
-            }
+        languages.append((name, duration, display_percent(percent)))
+
+    if languages:
+        name_width = max(12, max(len(name) for name, _, _ in languages))
+        duration_width = max(len(duration) for _, duration, _ in languages)
+        lines.extend(
+            f"  - {name:<{name_width}}  {duration:<{duration_width}}  ({percent})"
+            for name, duration, percent in languages
         )
-    return {
-        "range": stats.get("range") or "unknown",
-        "total_time": stats.get("human_readable_total") or "No activity tracked",
-        "languages": languages,
-    }
+    else:
+        lines.append("  No data")
+    return "\n".join(lines)
 
 
 def main():
@@ -66,13 +81,13 @@ def main():
 
     try:
         data = fetch_stats(user_id)
-        stats = {data.get("range") or "unknown": render_range(data)}
+        content = render(data)
         print(f"Fetched {data.get('range')}")
     except (HTTPError, OSError, http.client.HTTPException, SystemExit, ValueError) as error:
         print(f"Could not fetch WakaTime stats: {error}")
-        stats = {"unknown": {"range": "unknown", "total_time": "Unavailable", "languages": []}}
+        content = render(None)
 
-    update_section("waka", json.dumps(stats, indent=4, ensure_ascii=False))
+    update_section("waka", content)
 
 
 if __name__ == "__main__":

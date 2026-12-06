@@ -3,7 +3,7 @@
 
 Fetches the total scrobble count (user.getinfo) and the most-played
 tracks over the last 7 days (user.gettoptracks) from the Last.fm API
-and fills the <!--START_SECTION:music--> block with a JSON document.
+and fills the <!--START_SECTION:music--> block with terminal output.
 
 Requires the LASTFM_API_KEY secret and the LASTFM_USERNAME secret;
 without either of them the section is left untouched.
@@ -16,7 +16,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
-from readme_utils import update_section
+from readme_utils import PROMPT, display_value, update_section
 
 API = "https://ws.audioscrobbler.com/2.0/"
 TOP_TRACK_LIMIT = 5
@@ -81,7 +81,21 @@ def fetch_top_tracks(api_key, user):
 
 
 def render(total_plays, tracks):
-    return {"total_plays": total_plays, "top_tracks": tracks}
+    lines = [
+        f"{PROMPT} music",
+        "",
+        f"  Total plays (all time)  {display_value(total_plays)}",
+        "",
+        "Top tracks (last 7 days):",
+    ]
+    if not tracks:
+        lines.append("  No tracks")
+    for index, track in enumerate(tracks, start=1):
+        name = display_value(track.get("track"), "Unknown track")
+        artist = display_value(track.get("artist"), "Unknown artist")
+        plays = display_value(track.get("plays"))
+        lines.append(f"  {index}. {name} - {artist}  (Plays: {plays})")
+    return "\n".join(lines)
 
 
 def main():
@@ -108,12 +122,10 @@ def main():
         errors.append("top_tracks")
 
     if errors:
-        # Degrade: write whatever was fetched, keep the rest empty. If nothing
-        # was fetched at all, leave the section untouched.
-        print(f"Partial Last.fm data, updating without: {', '.join(errors)}")
+        print(f"Keeping the previous Last.fm snapshot after failures: {', '.join(errors)}")
+        return
 
-    if not errors:
-        update_section("music", json.dumps(render(total_plays, tracks), indent=4, ensure_ascii=False))
+    update_section("music", render(total_plays, tracks))
 
 
 if __name__ == "__main__":

@@ -3,7 +3,7 @@
 
 Collects profile statistics from the GitHub API — overview counts via
 REST, contribution calendar and language byte counts via GraphQL — and
-fills the <!--START_SECTION:github--> block with a JSON document.
+fills the <!--START_SECTION:github--> block with terminal output.
 
 The workflow provides GITHUB_TOKEN automatically; a personal access
 token may be supplied through GH_TOKEN for extra visibility. Every data
@@ -18,7 +18,7 @@ from datetime import date
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-from readme_utils import update_section
+from readme_utils import PROMPT, display_percent, display_value, update_section
 
 USERNAME = "PhantomPixel-0418"
 REST = "https://api.github.com"
@@ -193,7 +193,32 @@ def overview_stats(token):
 
 
 def render(stats):
-    return json.dumps(stats, indent=4, ensure_ascii=False)
+    overview = stats["overview"]
+    contributions = stats["contributions"]
+    fields = [
+        ("Public repositories", overview.get("public_repos")),
+        ("Stars received", overview.get("stars_received")),
+        ("Total commits", overview.get("total_commits")),
+        ("Pull requests opened", overview.get("pull_requests_opened")),
+        ("Issues opened", overview.get("issues_opened")),
+        ("Repos contributed to", overview.get("repos_contributed_to")),
+        ("Contributions", contributions.get("total")),
+        ("Current streak (days)", contributions.get("current_streak")),
+        ("Longest streak (days)", contributions.get("longest_streak")),
+    ]
+    width = max(len(label) for label, _ in fields)
+    lines = [f"{PROMPT} github_stats", ""]
+    lines.extend(f"  {label:<{width}}  {display_value(value)}" for label, value in fields)
+    lines.extend(["", "Top languages:"])
+    languages = [(display_value(name), percent) for name, percent in stats["top_languages"].items()]
+    if languages:
+        name_width = max(12, max(len(name) for name, _ in languages))
+        lines.extend(
+            f"  - {name:<{name_width}}  {display_percent(percent)}" for name, percent in languages
+        )
+    else:
+        lines.append("  No data")
+    return "\n".join(lines)
 
 
 def main():
