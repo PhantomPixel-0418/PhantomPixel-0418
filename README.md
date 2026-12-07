@@ -9,7 +9,7 @@ jinyu@github:~$ fastfetch
     .,lool: .ooooo,       --------------------
    ;oo;:    .coool.       OS: Ubuntu 26.04.1 LTS (Resolute Raccoon) x86_64
  ....         ''' ,l;     Kernel: Linux 7.0.0-1020-azure
-:oooo,            'oo.    CPU: AMD EPYC 9V74 80-Core (4) @ 3.69 GHz
+:oooo,            'oo.    CPU: AMD EPYC 7763 64-Core (4) @ 3.26 GHz
 looooc            :oo'    Memory: 15.61 GiB
  '::'             ,oo:
    ,.,       .... co,
@@ -35,22 +35,22 @@ Jinyu Zhang
 ```console
 jinyu@github:~$ github_stats
 
-  Public repositories    16
-  Stars received         10
-  Total commits          373
-  Pull requests opened   66
-  Issues opened          120
-  Repos contributed to   7
+  Public repositories    17
+  Stars received         11
+  Total commits          384
+  Pull requests opened   67
+  Issues opened          121
+  Repos contributed to   8
   Contributions          324
   Current streak (days)  19
   Longest streak (days)  19
 
 Top languages:
-  - C++           40.17%
-  - Java          30.64%
-  - TypeScript    18.28%
-  - Python        10.0%
-  - HTML          0.91%
+  - C++           37.74%
+  - Java          28.79%
+  - TypeScript    17.18%
+  - Python        9.39%
+  - JavaScript    6.06%
 ```
 
 <!--END_SECTION:github-->
@@ -74,14 +74,14 @@ Top tracks (last 7 days):
 jinyu@github:~$ coding
 
   Range       last 7 days
-  Total time  17 hrs 17 mins
+  Total time  19 hrs 40 mins
 
 Top languages:
-  - TypeScript    6 hrs 46 mins  (37.63%)
-  - Vue           4 hrs 2 mins   (22.43%)
-  - Markdown      2 hrs 36 mins  (14.5%)
-  - JavaScript    2 hrs          (11.12%)
-  - CSS           46 mins        (4.34%)
+  - TypeScript    5 hrs 26 mins  (26.67%)
+  - Vue           3 hrs 42 mins  (18.2%)
+  - Markdown      3 hrs 42 mins  (18.17%)
+  - JavaScript    2 hrs 46 mins  (13.59%)
+  - JSON          1 hr 23 mins   (6.82%)
 ```
 
 <!--END_SECTION:waka-->
@@ -93,6 +93,6 @@ Process finished with exit code 0
 
 <!-- markdownlint-disable MD033 -->
 <!--START_SECTION:refresh-->
-<p align="right"><small>Last refreshed: 2026-12-06 05:54 UTC</small></p>
+<p align="right"><small>Last refreshed: 2026-12-07 06:22 UTC</small></p>
 <!--END_SECTION:refresh-->
 <!-- markdownlint-enable MD033 -->
