@@ -9,7 +9,7 @@ jinyu@github:~$ fastfetch
     .,lool: .ooooo,       --------------------
    ;oo;:    .coool.       OS: Ubuntu 26.04.1 LTS (Resolute Raccoon) x86_64
  ....         ''' ,l;     Kernel: Linux 7.0.0-1024-azure
-:oooo,            'oo.    CPU: Intel(R) Xeon(R) 6973P-C (4) @ 2.60 GHz
+:oooo,            'oo.    CPU: INTEL(R) XEON(R) PLATINUM 8573C (4) @ 2.30 GHz
 looooc            :oo'    Memory: 15.61 GiB
  '::'             ,oo:
    ,.,       .... co,
@@ -37,13 +37,13 @@ jinyu@github:~$ github_stats
 
   Public repositories    18
   Stars received         12
-  Total commits          479
+  Total commits          480
   Pull requests opened   68
   Issues opened          121
   Repos contributed to   8
-  Contributions          434
-  Current streak (days)  33
-  Longest streak (days)  33
+  Contributions          435
+  Current streak (days)  34
+  Longest streak (days)  34
 
 Top languages:
   - TypeScript    54.01%
@@ -74,14 +74,14 @@ Top tracks (last 7 days):
 jinyu@github:~$ coding
 
   Range       last 7 days
-  Total time  17 hrs 42 mins
+  Total time  17 hrs 38 mins
 
 Top languages:
-  - Vue           4 hrs 30 mins  (23.76%)
-  - Markdown      4 hrs 8 mins   (21.88%)
-  - TypeScript    3 hrs 49 mins  (20.17%)
-  - JavaScript    3 hrs 30 mins  (18.55%)
-  - Other         1 hr 14 mins   (6.58%)
+  - Vue           4 hrs 23 mins  (23.49%)
+  - Markdown      4 hrs 8 mins   (22.18%)
+  - TypeScript    3 hrs 52 mins  (20.75%)
+  - JavaScript    3 hrs 30 mins  (18.8%)
+  - Other         1 hr 2 mins    (5.61%)
 ```
 
 <!--END_SECTION:waka-->
@@ -93,6 +93,6 @@ Process finished with exit code 0
 
 <!-- markdownlint-disable MD033 -->
 <!--START_SECTION:refresh-->
-<p align="right"><small>Last refreshed: 2026-12-18 03:59 UTC</small></p>
+<p align="right"><small>Last refreshed: 2026-12-19 03:56 UTC</small></p>
 <!--END_SECTION:refresh-->
 <!-- markdownlint-enable MD033 -->
