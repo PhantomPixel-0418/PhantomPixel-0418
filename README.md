@@ -37,11 +37,11 @@ jinyu@github:~$ github_stats
 
   Public repositories    18
   Stars received         12
-  Total commits          568
+  Total commits          577
   Pull requests opened   69
   Issues opened          123
   Repos contributed to   10
-  Contributions          482
+  Contributions          480
   Current streak (days)  43
   Longest streak (days)  43
 
@@ -74,14 +74,14 @@ Top tracks (last 7 days):
 jinyu@github:~$ coding
 
   Range       last 7 days
-  Total time  12 hrs 53 mins
+  Total time  18 hrs 41 mins
 
 Top languages:
-  - TypeScript    8 hrs 13 mins  (61.54%)
-  - Vue           2 hrs 52 mins  (21.5%)
-  - YAML          31 mins        (3.96%)
-  - Markdown      28 mins        (3.49%)
-  - Other         27 mins        (3.48%)
+  - Vue           8 hrs 32 mins  (43.96%)
+  - TypeScript    6 hrs          (30.95%)
+  - CSS           1 hr 14 mins   (6.42%)
+  - PowerShell    59 mins        (5.13%)
+  - Other         43 mins        (3.7%)
 ```
 
 <!--END_SECTION:waka-->
@@ -93,6 +93,6 @@ Process finished with exit code 0
 
 <!-- markdownlint-disable MD033 -->
 <!--START_SECTION:refresh-->
-<p align="right"><small>Last refreshed: 2026-12-27 04:27 UTC</small></p>
+<p align="right"><small>Last refreshed: 2026-12-28 04:52 UTC</small></p>
 <!--END_SECTION:refresh-->
 <!-- markdownlint-enable MD033 -->
